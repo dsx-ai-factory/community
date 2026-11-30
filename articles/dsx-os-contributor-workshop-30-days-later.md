@@ -34,6 +34,10 @@ Partners also offered to help validate Topograph changes on real InfiniBand hard
 
 By the end of the day, 33 external contributors had opened 21 pull requests. Activity across the participating repositories including pull requests, issues and comments was approximately 2.9 times the prior daily average.
 
+The activity didn't stop when the day ended. In the 30 days after the workshop, contributors outside NVIDIA opened 217 pull requests across the participating projects, up from 165 in the 30 days before, and the pace has kept rising since.
+
+![Outside contributions and pull requests in the 30 days before the workshop and the two periods after it](images/dsx-os-workshop-30-days-baseline.png)
+
 ## What makes this worth repeating
 
 The first workshop gave us a practical model to build on: prepare manageable issues, make maintainers available and follow through after participants leave.
