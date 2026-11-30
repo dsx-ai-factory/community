@@ -48,7 +48,7 @@ These first 30 days give us confidence that the format works as a starting point
 
 We invite more companies to bring their engineers, deployment experience and ideas to future DSX OS contributor workshops. Whether your team has a specific integration to improve or is looking for its first contribution, working directly with maintainers creates a practical place to start.
 
-Explore the DSX AI Factory projects, look for newcomer issues and let us know in the community repository if your company would like to participate in a future workshop.
+Explore the [DSX AI Factory projects](https://github.com/dsx-ai-factory), look for newcomer issues and let us know in the [community repository](https://github.com/dsx-ai-factory/community) if your company would like to participate in a future workshop.
 
 Help shape the software your team depends on and build the relationships to keep improving it together.
 
