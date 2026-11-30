@@ -25,7 +25,7 @@ Engineers from more than a dozen companies joined NVIDIA maintainers at our head
 The work reflected the different environments and needs partners bring to the community:
 
 - SUSE made the GPU Operator [report which operands are blocking readiness](https://github.com/NVIDIA/gpu-operator/pull/2988).
-- Red Hat started a Terraform provider generator and an Ansible collection for NVIDIA Infra Controller.
+- Red Hat started a [Terraform provider generator](https://github.com/dsx-ai-factory/infra-controller/pull/7218) and an [Ansible collection](https://github.com/dsx-ai-factory/infra-controller/pull/7049) for NVIDIA Infra Controller.
 - HPE improved GPU Operator [diagnostics](https://github.com/NVIDIA/gpu-operator/pull/2985) and [monitoring](https://github.com/NVIDIA/gpu-operator/pull/2987).
 
 Partners also shared feedback on roadmaps, releases and governance.
