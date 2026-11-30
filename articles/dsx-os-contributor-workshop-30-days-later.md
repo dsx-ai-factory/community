@@ -52,7 +52,7 @@ Explore the DSX AI Factory projects, look for newcomer issues and let us know in
 
 Help shape the software your team depends on and build the relationships to keep improving it together.
 
-Reach out to the core team [Arun Gupta](https://dsx-ai-factory.slack.com/archives/D0BTF5HN763), [Shally Garg](https://dsx-ai-factory.slack.com/archives/D0BTWFCB2SE) or [Shweta Barge](https://dsx-ai-factory.slack.com/archives/D0CL7F0JG21) after joining the [DSX-ai-factory](https://inviter.co/dsx-ai-factory) Slack org.
+Join the [DSX-ai-factory](https://inviter.co/dsx-ai-factory) Slack org, then reach out to the core team in our [Slack channel](https://dsx-ai-factory.slack.com/archives/C0CN3DSP7E2).
 
 ---
 
