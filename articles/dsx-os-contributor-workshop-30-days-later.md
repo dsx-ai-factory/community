@@ -22,11 +22,11 @@ The goal extended beyond the afternoon: help contributors build the familiarity 
 
 Engineers from more than a dozen companies joined NVIDIA maintainers at our headquarters and online, working across 13 projects, including GPU Operator, Container Toolkit, NVSentinel, Topograph and AI Cluster Runtime (AICR).
 
-The work reflected the different environments and needs partners bring to the community:
+The work during and after the workshop reflected the different environments and needs partners bring to the community:
 
-- SUSE added a Rancher Fleet deployer to AICR and wrote guides for running on SUSE Linux Enterprise and RKE2.
-- Red Hat started a Terraform provider generator and an Ansible collection for NVIDIA Infra Controller, while also fixing a database connection setting.
-- HPE improved GPU Operator diagnostics and monitoring.
+- SUSE made GPU Operator [report which operands block readiness](https://github.com/NVIDIA/gpu-operator/pull/2988), then added a [Rancher Fleet deployer](https://github.com/NVIDIA/aicr/pull/3043) to AICR and wrote guides for running on [SUSE Linux Enterprise and RKE2](https://github.com/NVIDIA/aicr/pull/3040) ([NVSentinel guide](https://github.com/NVIDIA/NVSentinel/pull/1958)).
+- Red Hat started a [Terraform provider generator](https://github.com/dsx-ai-factory/infra-controller/pull/7218) and an [Ansible collection](https://github.com/dsx-ai-factory/infra-controller/pull/7049) for NVIDIA Infra Controller, while also fixing a [database connection setting](https://github.com/dsx-ai-factory/nv-rms/pull/30).
+- HPE improved GPU Operator [diagnostics](https://github.com/NVIDIA/gpu-operator/pull/2985) and [monitoring](https://github.com/NVIDIA/gpu-operator/pull/2987).
 - SAP contributed to Topograph.
 - Lambda proposed a [CI workflow and test suite](https://github.com/dsx-ai-factory/exemplar-performance/pull/64) for Exemplar Performance.
 
