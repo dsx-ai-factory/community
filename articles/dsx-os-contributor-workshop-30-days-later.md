@@ -28,7 +28,7 @@ The work reflected the different environments and needs partners bring to the co
 - Red Hat started a Terraform provider generator and an Ansible collection for NVIDIA Infra Controller, while also fixing a database connection setting.
 - HPE improved GPU Operator diagnostics and monitoring.
 - SAP contributed to Topograph.
-- Lambda proposed a CI workflow and test suite for Exemplar Performance.
+- Lambda proposed a [CI workflow and test suite](https://github.com/dsx-ai-factory/exemplar-performance/pull/64) for Exemplar Performance.
 
 Partners also offered to help validate Topograph changes on real InfiniBand hardware and shared feedback on roadmaps, releases and governance.
 
