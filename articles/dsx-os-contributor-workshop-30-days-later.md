@@ -1,6 +1,6 @@
 # Building DSX OS together: 30 days after our first contributor workshop
 
-Our goal was to help partners become lasting contributors. Thirty days later, more than 60% of the workshop's external contributors had contributed again.
+Our goal was to help partners become lasting contributors and to make it easier to build integrations between their platforms and DSX OS. Thirty days later, more than 60% of the external contributors at our [September 30 contributor workshop](https://www.linkedin.com/feed/update/urn:li:activity:7514479530074509312/) had contributed again.
 
 The people who deploy and operate AI factories bring experience that should help shape the software behind them. Our goal is to make contributing that experience to NVIDIA DSX OS a practical, ongoing collaboration.
 
