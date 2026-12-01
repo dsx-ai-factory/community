@@ -54,7 +54,7 @@ Explore the [DSX AI Factory projects](https://github.com/dsx-ai-factory), look f
 
 Help shape the software your team depends on and build the relationships to keep improving it together.
 
-Join the [DSX-ai-factory](https://inviter.co/dsx-ai-factory) Slack org, then reach out to the core team in our [Slack channel](https://dsx-ai-factory.slack.com/archives/C0CN3DSP7E2).
+Join the [dsx-ai-factory](https://inviter.co/dsx-ai-factory) Slack org, then reach out to the core team in our [Slack channel](https://dsx-ai-factory.slack.com/archives/C0CN3DSP7E2).
 
 ---
 
