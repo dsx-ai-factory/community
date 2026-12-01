@@ -32,7 +32,7 @@ Partners also shared feedback on roadmaps, releases and governance.
 
 By the end of the day, 33 people from outside NVIDIA had contributed through pull requests, issues and comments, and together they opened 21 pull requests. Across the participating repositories, that day's activity was about 2.9 times the daily average of the 30 days before.
 
-The activity didn't stop when the day ended. In the 30 days after the workshop, contributors outside NVIDIA opened 216 pull requests across the participating projects, up from 165 in the 30 days before. In the next 30 days they opened 251, and daily contributions ran a third above the pre-workshop baseline.
+The activity didn't stop when the day ended. In the 30 days after the workshop, contributors outside NVIDIA opened 216 pull requests across the participating projects, up from 165 in the 30 days before. In the following 30 days they opened 251. Counting pull requests, issues and comments together, their daily contributions in that second period were a third higher than in the 30 days before the workshop.
 
 ![Outside contributions and pull requests in the 30 days before the workshop and the two periods after it](images/dsx-os-workshop-30-days-baseline.png)
 
