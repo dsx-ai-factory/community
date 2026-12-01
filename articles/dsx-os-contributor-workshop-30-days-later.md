@@ -30,7 +30,7 @@ The work reflected the different environments and needs partners bring to the co
 
 Partners also shared feedback on roadmaps, releases and governance.
 
-By the end of the day, 33 external contributors had taken part and opened 21 pull requests. Activity across the participating repositories including pull requests, issues and comments was approximately 2.9 times the prior daily average.
+By the end of the day, 33 people from outside NVIDIA had contributed through pull requests, issues and comments, and together they opened 21 pull requests. Across the participating repositories, that day's activity was about 2.9 times the daily average of the 30 days before.
 
 The activity didn't stop when the day ended. In the 30 days after the workshop, contributors outside NVIDIA opened 216 pull requests across the participating projects, up from 165 in the 30 days before. In the next 30 days they opened 251, and daily contributions ran a third above the pre-workshop baseline.
 
