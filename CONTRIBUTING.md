@@ -2,14 +2,15 @@
 
 Thank you for your interest in contributing. This repository publishes community
 articles and hosts discussions about the open-source components of the NVIDIA DSX
-AI Factory. Contributions are welcome from NVIDIA employees, partners, customers,
+AI Factory, along with small code samples that accompany them. Contributions are welcome from NVIDIA employees, partners, customers,
 and the wider open-source community.
 
 ## What this repository is for
 
-This repository is for **articles and discussion**, not for product source code.
-The components themselves live in their own repositories in the
-[`dsx-ai-factory`](https://github.com/dsx-ai-factory) organization.
+This repository is for **articles and discussion**, and for small code samples that
+accompany them. It is not for product source code. The components themselves live in
+their own repositories in the [`dsx-ai-factory`](https://github.com/dsx-ai-factory)
+organization. See [Code samples](#code-samples) for what code may be added here.
 
 Content that belongs here:
 
@@ -22,6 +23,7 @@ Content that belongs here:
 | Event announcement or recap | Summary of NVIDIA event presence, announcements, and key takeaways |
 | Exploratory post | Open-source philosophy, governance updates, how NVIDIA approaches a problem |
 | Contributor spotlight | Who a contributor is, what they built, and what they learned |
+| Code sample | A small, self-contained example that accompanies an article (see [Code samples](#code-samples)) |
 
 The [`communities/`](communities/README.md) directory lists the open communities for DSX AI Factory
 projects and how their meetings work. To add or update a community, see
@@ -46,43 +48,80 @@ prior issue. Open a pull request directly.
 - Confirm nothing in your contribution is confidential, embargoed, or pre-release.
   Everything merged here becomes public. If you are unsure whether something is
   announceable, ask before opening the pull request, not after.
-- Confirm you have the right to submit the content under this repository's license.
+- Confirm you have the right to submit the content under the license that applies to it
+  (CC-BY-4.0 for documentation and assets, Apache-2.0 for source code).
 - Confirm any third-party material you quote or adapt is attributed, and that its
   license permits the use.
 - Confirm any screenshots, logos, or images you include are cleared for public use.
-- If your content mentions third-party trademarks or logos, add the required
-  [trademark notice](#trademarks-and-logos) at the bottom.
+- Add the standard [license and trademark footer](#trademarks-and-logos) at the bottom
+  of every documentation page.
+- If you add a code-only file, include the [required header](#code-samples).
 
 ## Licensing and ownership of contributions
 
-This repository is licensed under
-[Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE).
+This repository is dual-licensed (see [LICENSE](LICENSE)):
+
+| Material | License |
+| --- | --- |
+| Documentation, articles, and assets (images, diagrams, and similar) | [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/) |
+| Source code, including code-only files | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 
 **You keep the copyright in what you write.** Signing off on a contribution does not
 transfer ownership of your work to NVIDIA. It certifies that you have the right to
-submit the contribution and that it is offered under the repository's license, so that
-anyone may reuse it under CC-BY-4.0 with attribution. This is what the Developer
-Certificate of Origin below establishes.
+submit the contribution and that it is offered under the license that applies to the
+contributed material: CC-BY-4.0 for documentation and assets, Apache-2.0 for source
+code. Anyone may then reuse it under that license, with attribution. This is what the
+Developer Certificate of Origin below establishes.
+
+If a contribution mixes material, for example an article with an embedded code sample,
+each part is licensed according to the table above.
 
 If your employer holds the copyright in work you do, make sure you have permission to
 contribute it under these terms before you sign off.
 
+## Code samples
+
+Most contributions here are articles. Small, self-contained code samples that
+accompany an article may be added alongside it. Full projects belong in their own
+repository in the [`dsx-ai-factory`](https://github.com/dsx-ai-factory) organization.
+
+- **Code-only files** (scripts, configuration, and other source files) must start with
+  the NVIDIA copyright notice and the SPDX license identifier. Adjust the comment syntax
+  to the language. If a file begins with a shebang (`#!`), keep the shebang on the first
+  line and put the header immediately after it:
+
+  ```
+  SPDX-FileCopyrightText: Copyright (c) <year> NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  SPDX-License-Identifier: Apache-2.0
+  ```
+
+  This is a header convention. It applies to every code-only file regardless of who
+  wrote it, and it does not transfer ownership of your contribution to NVIDIA.
+- **Jupyter notebooks** (`.ipynb`) are JSON and cannot hold comment headers. Put the same
+  two lines in the notebook's first Markdown cell instead.
+- **Documentation files** (Markdown articles and similar) do not need a source-code
+  header. They carry the footer described in the next section.
+- Code that ships in a fenced block inside an article is part of the article and does
+  not need a header.
+
 ## Trademarks and logos
 
-Articles and other documentation that mention or display third-party trademarks or
-logos must end with the following notice, as the last element of the page:
+Every article and other documentation page must end with the following footer, as the
+last element of the page. The exceptions are `CODE_OF_CONDUCT.md`, which reproduces the
+Contributor Covenant text, and `SECURITY.md`; both intentionally have no footer.
 
-> © 2026 NVIDIA Corporation. All rights reserved. NVIDIA, the NVIDIA logo, and other NVIDIA product and service names are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries and regions. Other company, product, and service names may be trademarks of their respective owners.
+> Unless otherwise noted, documentation and assets are licensed under CC-BY-4.0, and source code under Apache-2.0. Contributors retain copyright in their contributions. Trademarks and logos remain the property of their respective owners; no trademark rights are granted.
 
 Before you open a pull request:
 
-- Check whether your content names a third-party product or company, or shows a
-  third-party logo. If it does, add the notice above at the bottom, verbatim.
-- Do not alter the wording of the notice.
+- Add the footer above at the bottom of your page, verbatim. Do not alter the wording.
+- Do not add an NVIDIA copyright reservation to your own documentation. Copyright stays
+  with the contributor or their employer, and the footer states the license that
+  applies. (Code-only files are the exception; see [Code samples](#code-samples).)
 - Use a logo only if you have confirmed it is cleared for public use (see the
-  checklist above).
+  checklist above). The footer grants no trademark rights.
 
-Maintainers check for the notice during review.
+Maintainers check for the footer during review.
 
 ## Signing Off Your Work
 
@@ -150,4 +189,4 @@ Open a discussion in the
 
 ---
 
-© 2026 NVIDIA Corporation. All rights reserved. NVIDIA, the NVIDIA logo, and other NVIDIA product and service names are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries and regions. Other company, product, and service names may be trademarks of their respective owners.
+Unless otherwise noted, documentation and assets are licensed under CC-BY-4.0, and source code under Apache-2.0. Contributors retain copyright in their contributions. Trademarks and logos remain the property of their respective owners; no trademark rights are granted.

@@ -370,3 +370,7 @@ Repos as shown on the session slides; presenters as named on the slides. Descrip
 [image11]: images/kubecon-2026-dsx-ai-factory-day-report/image11.jpg
 [image12]: images/kubecon-2026-dsx-ai-factory-day-report/image12.png
 [image13]: images/kubecon-2026-dsx-ai-factory-day-report/image13.png
+
+---
+
+Unless otherwise noted, documentation and assets are licensed under CC-BY-4.0, and source code under Apache-2.0. Contributors retain copyright in their contributions. Trademarks and logos remain the property of their respective owners; no trademark rights are granted.
