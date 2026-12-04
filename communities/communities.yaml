@@ -15,6 +15,7 @@
 #   slack:         channel in the DSX AI Factory Slack workspace
 #   mailing_list:  address and join page (meeting invites and announcements)
 #   meetings:      cadence, day, time and time zone; "to be announced" if not set
+#                  optional: url (join link), recordings_url, calendar_url
 #   notes:         meeting notes document (open for comments)
 #   drive_folder:  public folder with notes, recordings and slides
 #   leads:         optional; GitHub handles of the people who run the community
@@ -33,6 +34,9 @@ communities:
       cadence: monthly
       day: second Tuesday of each month
       time: 9:00 AM PT
+      url: https://meet.google.com/qss-pkjd-biw
+      recordings_url: https://drive.google.com/drive/folders/1w1JYjq4u5csDa24IGCoZfIdgAFoREAKT
+      calendar_url: "https://calendar.google.com/calendar/embed?src=c_d83d62cba35a7b67c739c701dd77122feefff93389c4cc83b5c2b1d224c07c75%40group.calendar.google.com"
       first_meeting: In person at the DSX OS Contributor Workshop, Monday, November 9, 2026, 4:45 to 5:45 PM MT, Salt Lake City
     notes: https://docs.google.com/document/d/1rHtnDgfv1IRiFmGpOrc7v1MGVfeCo2ASzWZOmKscyyg/edit
     drive_folder: https://drive.google.com/drive/folders/1o7_A5w-Hq1jNgnwOj8Q415LLxlmLwNla
