@@ -5,9 +5,9 @@ open-source components of NVIDIA's DSX AI Factory platform. It exists so a devel
 partner, or customer working with DSX has one place to find release notes, technical
 deep dives, how-tos, and community conversation about the components as they ship.
 
-**This repository does not contain source code.** Community articles and posts may
-include example code snippets for illustration, but each named project lives in its
-own repository.
+This repository is primarily articles and discussion. Each named project lives in its
+own repository. Small, self-contained code samples that accompany an article may also
+live here; see [CONTRIBUTING.md](CONTRIBUTING.md#code-samples).
 
 ## Open-Source Components
 
@@ -32,11 +32,16 @@ Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
-Content in this repository is licensed under
-[Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE).
+This repository is dual-licensed (see [LICENSE](LICENSE)):
 
-You may share and adapt it, including commercially, provided you give appropriate credit.
-Contributors keep the copyright in their own work. See
+| Material | License |
+| --- | --- |
+| Documentation, articles, and assets (images, diagrams, and similar) | [Creative Commons Attribution 4.0 International (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/) |
+| Source code, including code-only files | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+
+You may share and adapt either, including commercially, under the terms of the license
+that applies. Contributors keep the copyright in their own work, and each contribution
+is submitted under the license that applies to the contributed material. See
 [CONTRIBUTING.md](CONTRIBUTING.md#licensing-and-ownership-of-contributions).
 
 Third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
@@ -48,4 +53,4 @@ Do not report security vulnerabilities in a public issue or discussion. Follow
 
 ---
 
-© 2026 NVIDIA Corporation. All rights reserved. NVIDIA, the NVIDIA logo, and other NVIDIA product and service names are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries and regions. Other company, product, and service names may be trademarks of their respective owners.
+Unless otherwise noted, documentation and assets are licensed under CC-BY-4.0, and source code under Apache-2.0. Contributors retain copyright in their contributions. Trademarks and logos remain the property of their respective owners; no trademark rights are granted.
