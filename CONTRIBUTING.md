@@ -85,9 +85,10 @@ Most contributions here are articles. Small, self-contained code samples that
 accompany an article may be added alongside it. Full projects belong in their own
 repository in the [`dsx-ai-factory`](https://github.com/dsx-ai-factory) organization.
 
-- **Code-only files** (scripts, configuration, notebooks, and other source files) must
-  start with the NVIDIA copyright notice and the SPDX license identifier. Adjust the
-  comment syntax to the language:
+- **Code-only files** (scripts, configuration, and other source files) must start with
+  the NVIDIA copyright notice and the SPDX license identifier. Adjust the comment syntax
+  to the language. If a file begins with a shebang (`#!`), keep the shebang on the first
+  line and put the header immediately after it:
 
   ```
   SPDX-FileCopyrightText: Copyright (c) <year> NVIDIA CORPORATION & AFFILIATES. All rights reserved.
@@ -96,6 +97,8 @@ repository in the [`dsx-ai-factory`](https://github.com/dsx-ai-factory) organiza
 
   This is a header convention. It applies to every code-only file regardless of who
   wrote it, and it does not transfer ownership of your contribution to NVIDIA.
+- **Jupyter notebooks** (`.ipynb`) are JSON and cannot hold comment headers. Put the same
+  two lines in the notebook's first Markdown cell instead.
 - **Documentation files** (Markdown articles and similar) do not need a source-code
   header. They carry the footer described in the next section.
 - Code that ships in a fenced block inside an article is part of the article and does
@@ -104,15 +107,17 @@ repository in the [`dsx-ai-factory`](https://github.com/dsx-ai-factory) organiza
 ## Trademarks and logos
 
 Every article and other documentation page must end with the following footer, as the
-last element of the page:
+last element of the page. The exceptions are `CODE_OF_CONDUCT.md`, which reproduces the
+Contributor Covenant text, and `SECURITY.md`; both intentionally have no footer.
 
 > Unless otherwise noted, documentation and assets are licensed under CC-BY-4.0, and source code under Apache-2.0. Contributors retain copyright in their contributions. Trademarks and logos remain the property of their respective owners; no trademark rights are granted.
 
 Before you open a pull request:
 
 - Add the footer above at the bottom of your page, verbatim. Do not alter the wording.
-- Do not add an NVIDIA copyright reservation to your own work. Copyright stays with the
-  contributor or their employer, and the footer states the license that applies.
+- Do not add an NVIDIA copyright reservation to your own documentation. Copyright stays
+  with the contributor or their employer, and the footer states the license that
+  applies. (Code-only files are the exception; see [Code samples](#code-samples).)
 - Use a logo only if you have confirmed it is cleared for public use (see the
   checklist above). The footer grants no trademark rights.
 
