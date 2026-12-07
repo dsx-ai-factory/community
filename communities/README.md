@@ -20,6 +20,7 @@ To learn how meetings run, see [community-meetings.md](community-meetings.md).
 | [NVIDIA DSX K8s Cluster Management](#nvidia-dsx-k8s-cluster-management) | `#nvidia-dsx-k8s-cluster-management` | To be announced | To be announced | [Notes](https://docs.google.com/document/d/1l5jWUBUG5ZkuZTFFT55T1qpoIN7VCXoU0dAZu0LE4UQ/edit) | [Folder](https://drive.google.com/drive/folders/1U-MwG5p1apImw8tsuwCRoT-h3rl5XADP) |
 | [NVIDIA DSX K8s Cluster Health & Configuration](#nvidia-dsx-k8s-cluster-health--configuration) | `#nvidia-dsx-k8s-cluster-health-configuration` | To be announced | To be announced | [Notes](https://docs.google.com/document/d/1NE8SSWKVj17VJ_Cae186yf5xse2NpfW8t0633JKtZpk/edit) | [Folder](https://drive.google.com/drive/folders/1lF6WQo1kmeond1C3nKf2pSfBiZkpcPqV) |
 | [NVIDIA Run:ai](#nvidia-runai) | `#run-ai` | [run-ai@dsxaifactory.com](https://groups.google.com/a/dsxaifactory.com/g/run-ai) | To be announced | [Notes](https://docs.google.com/document/d/1JbbBnGL-E0OS0pH0bjf7OSCYNRJyyMpzSkg2s12qHcc/edit) | [Folder](https://drive.google.com/drive/folders/18fJnJw4c9mTwq3IOvEL8zDqkxq_pullC) |
+| [NVIDIA AIStore](#nvidia-aistore) | [#nvidia-aistore](https://dsx-ai-factory.slack.com/archives/C0CQC8Z5H18) | To be announced | To be announced | [Notes](https://docs.google.com/document/d/1BLdz0JlbccOJ4TuEYgotv6lIIdA28_AFLU7Jbh4PPbw/edit) | [Folder](https://drive.google.com/drive/folders/1ng_wpnZ2weatWuGy9mCqXC4bgSNwA1Pm) |
 
 ### NVIDIA GPU Operator
 
@@ -69,6 +70,18 @@ The AI workload orchestration platform for Kubernetes.
 - **First meeting:** in person at the [DSX OS Contributor Workshop](https://events.nvidia.com/dsx-os-inference-workshop), Monday, November 9, 2026, 4:45 to 5:45 PM MT, Salt Lake City
 - **Meeting notes:** [Google Doc](https://docs.google.com/document/d/1JbbBnGL-E0OS0pH0bjf7OSCYNRJyyMpzSkg2s12qHcc/edit)
 - **Drive folder:** [notes, recordings, and slides](https://drive.google.com/drive/folders/18fJnJw4c9mTwq3IOvEL8zDqkxq_pullC)
+
+### NVIDIA AIStore
+
+Distributed object storage for AI workloads.
+
+- **Repositories:** [NVIDIA/aistore](https://github.com/NVIDIA/aistore) (AIStore), [NVIDIA/ais-k8s](https://github.com/NVIDIA/ais-k8s) (Kubernetes operator and Helm charts), [NVIDIA/ais-etl](https://github.com/NVIDIA/ais-etl) (AIStore ETL Subsystem)
+- **Slack:** [#nvidia-aistore](https://dsx-ai-factory.slack.com/archives/C0CQC8Z5H18)
+- **Mailing list:** to be announced
+- **Meetings:** to be announced
+- **Meeting notes:** [Google Doc](https://docs.google.com/document/d/1BLdz0JlbccOJ4TuEYgotv6lIIdA28_AFLU7Jbh4PPbw/edit)
+- **Meeting recordings:** [Recordings folder](https://drive.google.com/drive/folders/1vvZEzoVLvNgW8WL6bjXhG4_JrxDDN1fn)
+- **Drive folder:** [notes, recordings, and slides](https://drive.google.com/drive/folders/1ng_wpnZ2weatWuGy9mCqXC4bgSNwA1Pm)
 
 ## How this page is maintained
 

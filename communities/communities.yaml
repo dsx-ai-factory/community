@@ -86,3 +86,18 @@ communities:
       first_meeting: In person at the DSX OS Contributor Workshop, Monday, November 9, 2026, 4:45 to 5:45 PM MT, Salt Lake City
     notes: https://docs.google.com/document/d/1JbbBnGL-E0OS0pH0bjf7OSCYNRJyyMpzSkg2s12qHcc/edit
     drive_folder: https://drive.google.com/drive/folders/18fJnJw4c9mTwq3IOvEL8zDqkxq_pullC
+
+  - id: aistore
+    name: NVIDIA AIStore
+    description: Distributed object storage for AI workloads.
+    repositories:
+      - https://github.com/NVIDIA/aistore
+      - https://github.com/NVIDIA/ais-k8s
+      - https://github.com/NVIDIA/ais-etl
+    slack: "#nvidia-aistore"
+    mailing_list: to be announced
+    meetings:
+      cadence: to be announced
+      recordings_url: https://drive.google.com/drive/folders/1vvZEzoVLvNgW8WL6bjXhG4_JrxDDN1fn
+    notes: https://docs.google.com/document/d/1BLdz0JlbccOJ4TuEYgotv6lIIdA28_AFLU7Jbh4PPbw/edit
+    drive_folder: https://drive.google.com/drive/folders/1ng_wpnZ2weatWuGy9mCqXC4bgSNwA1Pm
