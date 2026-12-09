@@ -13,7 +13,7 @@ Large model inference has distinct compute phases — processing the prompt and 
 * **Frontend/Router** receives inference requests and routes them to the right worker, supporting both aggregated and disaggregated serving.
 * **Prefill and Decode workers** split the compute-heavy initial pass from token generation, handing off KV cache state between them over high-speed interconnects (NIXL) instead of recomputing it.
 * **Model Express** loads a new worker's weights peer-to-peer from a GPU that already has them, instead of pulling cold from storage — cutting deployment-to-ready time significantly for new or scaled-out workers.
-* **Snapshot** restores a new worker from a previously saved, initialized engine state instead of a cold model load, so replacing or scaling a worker doesn't mean paying the full startup cost again.
+* **Snapshot** restores a new worker from a previously saved, initialized engine state instead of a cold model load, so replacing or scaling a worker doesn't mean paying the full startup cost again. Currently in preview: restores only onto matching hardware (same GPU and CPU type), and only single-node workloads for now.
 
 Together, these let teams serve inference with lower latency and faster scaling than a single-phase, cold-start architecture allows.
 
