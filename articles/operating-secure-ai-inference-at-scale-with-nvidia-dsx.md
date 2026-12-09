@@ -2,7 +2,7 @@
 
 Serving AI inference at scale takes more than a validated, shared Kubernetes foundation. Teams need a serving architecture that keeps latency low as demand grows, a way to share the same GPUs fairly between inference and training, and security controls for the AI agents and sensitive data now running on that infrastructure.
 
-At KubeCon \+ CloudNativeCon North America 2026, NVIDIA is demonstrating how selected [NVIDIA DSX OS](https://docs.nvidia.com/dsx#dsx-os) open-source components work together to operate secure, low-latency AI inference on shared infrastructure. This builds on the AI-ready, validated, and orchestrated foundation covered in [*Managing Shared AI Infrastructure with NVIDIA DSX*](https://github.com/dsx-ai-factory/community/blob/main/articles/managing-shared-ai-infrastructure-with-nvidia-dsx.md) — this recipe picks up from there and focuses on serving inference, sharing GPUs between inference and training, and securing agents and data in use.
+At KubeCon \+ CloudNativeCon North America 2026, NVIDIA demonstrated how selected [NVIDIA DSX OS](https://docs.nvidia.com/dsx#dsx-os) open-source components work together to operate secure, low-latency AI inference on shared infrastructure. This builds on the AI-ready, validated, and orchestrated foundation covered in [*Managing Shared AI Infrastructure with NVIDIA DSX*](https://github.com/dsx-ai-factory/community/blob/main/articles/managing-shared-ai-infrastructure-with-nvidia-dsx.md) — this recipe picks up from there and focuses on serving inference, sharing GPUs between inference and training, and securing agents and data in use.
 
 ## Serve inference with a disaggregated, low-latency architecture
 
@@ -12,8 +12,8 @@ Large model inference has distinct compute phases — processing the prompt and 
 
 * **Frontend/Router** receives inference requests and routes them to the right worker, supporting both aggregated and disaggregated serving.
 * **Prefill and Decode workers** split the compute-heavy initial pass from token generation, handing off KV cache state between them over high-speed interconnects (NIXL) instead of recomputing it.
-* **Model Express** loads a new worker's weights peer-to-peer from a GPU that already has them, instead of pulling cold from storage — cutting deployment-to-ready time significantly for new or scaled-out workers.
-* **Snapshot** restores a new worker from a previously saved, initialized engine state instead of a cold model load, so replacing or scaling a worker doesn't mean paying the full startup cost again. Currently in preview: restores only onto matching hardware (same GPU and CPU type), and only single-node workloads for now.
+* [**Model Express**](https://github.com/ai-dynamo/modelexpress) loads a new worker's weights peer-to-peer from a GPU that already has them, instead of pulling cold from storage — cutting deployment-to-ready time significantly for new or scaled-out workers.
+* [**Snapshot**](https://github.com/ai-dynamo/snapshot) restores a new worker from a previously saved, initialized engine state instead of a cold model load, so replacing or scaling a worker doesn't mean paying the full startup cost again. Currently in preview: restores only onto matching hardware (same GPU and CPU type), and only single-node workloads for now.
 
 Together, these let teams serve inference with lower latency and faster scaling than a single-phase, cold-start architecture allows.
 
