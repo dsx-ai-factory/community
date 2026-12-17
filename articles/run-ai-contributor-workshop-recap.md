@@ -9,15 +9,26 @@ Building on the momentum from our [first contributor workshop in September](dsx-
 
 ## The day in numbers
 
-The workshop helped grow awareness of, and build momentum around, the Run:ai open-source projects. During the day, contributors opened 79 pull requests and 20 issues, and left 152 comments. Compared with a 30-day baseline, the overall activity for the day was up 8x (251 vs. 30).
+One day, one room and a lot of laptops moved the Run:ai open-source projects further than a typical month does.
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h1>251</h1><strong>contributions in one day</strong><br>8x the 30-day baseline</td>
+    <td align="center" width="25%"><h1>79</h1><strong>pull requests opened</strong><br>about 11x the baseline</td>
+    <td align="center" width="25%"><h1>29</h1><strong>first-time contributors</strong><br>about 21x the baseline</td>
+    <td align="center" width="25%"><h1>152</h1><strong>review and issue comments</strong><br>more than 8x the baseline</td>
+  </tr>
+</table>
+
+The full picture, compared with the 30-day baseline:
 
 | | Workshop day | 30-day baseline | Change |
 | --- | --- | --- | --- |
-| Pull requests | 79 | 7 | up about 11x |
-| Issues | 20 | 5 | up 4x |
-| Comments on pull requests and issues | 152 | 18 | up 8.5x |
-| All activity | 251 | 30 | up 8x |
-| First-time contributors | 29 | 1.4 | up about 21x |
+| First-time contributors | 29 | 1.4 | **up about 21x** |
+| Pull requests | 79 | 7 | **up about 11x** |
+| Comments on pull requests and issues | 152 | 18 | **up more than 8x** |
+| All activity | 251 | 30 | **up 8x** |
+| Issues | 20 | 5 | **up 4x** |
 
 Contributors joined from 30 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
