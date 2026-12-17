@@ -9,7 +9,7 @@ Building on the momentum from our [first contributor workshop in September](dsx-
 
 ## The day in numbers
 
-The workshop helped grow awareness of, and build momentum around, the Run:ai open-source projects. During the day, 52 contributors opened 79 pull requests and 20 issues, and left 152 comments. Compared with a 30-day baseline, the overall activity for the day was up 8x (251 vs. 30).
+The workshop helped grow awareness of, and build momentum around, the Run:ai open-source projects. During the day, contributors opened 79 pull requests and 20 issues, and left 152 comments. Compared with a 30-day baseline, the overall activity for the day was up 8x (251 vs. 30).
 
 | | Workshop day | 30-day baseline | Change |
 | --- | --- | --- | --- |
