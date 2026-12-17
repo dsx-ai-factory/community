@@ -11,13 +11,13 @@ Building on the momentum from our [first contributor workshop in September](dsx-
 
 One day, one room and a lot of laptops moved the Run:ai open-source projects further than a typical month does.
 
-<table width="100%">
+<table>
   <tr>
-    <td align="center" width="20%"><h1>251</h1><strong>contributions</strong><br>8x<br>baseline 30</td>
-    <td align="center" width="20%"><h1>79</h1><strong>pull requests</strong><br>about 11x<br>baseline 7</td>
-    <td align="center" width="20%"><h1>29</h1><strong>first-timers</strong><br>about 21x<br>baseline 1.4</td>
-    <td align="center" width="20%"><h1>152</h1><strong>comments</strong><br>more than 8x<br>baseline 18</td>
-    <td align="center" width="20%"><h1>20</h1><strong>issues</strong><br>4x<br>baseline 5</td>
+    <td align="center" valign="top" width="20%"><h1>251</h1><strong>contributions</strong><br>8x<br>baseline 30<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td align="center" valign="top" width="20%"><h1>79</h1><strong>pull requests</strong><br>about 11x<br>baseline 7<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td align="center" valign="top" width="20%"><h1>29</h1><strong>first-timers</strong><br>about 21x<br>baseline 1.4<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td align="center" valign="top" width="20%"><h1>152</h1><strong>comments</strong><br>more than 8x<br>baseline 18<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td align="center" valign="top" width="20%"><h1>20</h1><strong>issues</strong><br>4x<br>baseline 5<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
   </tr>
 </table>
 
