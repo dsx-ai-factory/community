@@ -2,6 +2,11 @@
 
 Building on the momentum from our [first contributor workshop in September](dsx-os-contributor-workshop-30-days-later.md) and our [KubeCon North America workshop in Salt Lake City](kubecon-2026-dsx-os-contributor-workshop.md), we wrapped up the third DSX OSS Contributor Workshop on December 16 at NVIDIA headquarters in Santa Clara, with partners joining both in person and online. This workshop centered on [NVIDIA Run:ai](https://github.com/dsx-ai-factory/run-ai) and its ecosystem of related open-source projects. The [registration and agenda](run-ai-contributor-workshop.md) describe how the day was planned.
 
+<p align="center">
+  <img src="images/runai-workshop-attendees.jpg" width="70%" alt="Contributors and maintainers who joined in person, gathered in the Voyager building lobby beside decorated holiday trees"><br>
+  <em>Everyone who joined us in person, in the Voyager building at NVIDIA headquarters.</em>
+</p>
+
 ## The day in numbers
 
 The workshop helped grow awareness of, and build momentum around, the Run:ai open-source projects. During the day, 52 contributors opened 79 pull requests and 20 issues, and left 152 comments. Compared with a 30-day baseline, the overall activity for the day was up 8x (251 vs. 30).
@@ -16,6 +21,36 @@ The workshop helped grow awareness of, and build momentum around, the Run:ai ope
 
 Contributors joined from 30 companies, including Nirmata, PayPal, Fireworks AI, HPE, Spectro Cloud, SUSE, Lambda, Mirantis, Salesforce, Upbound, Broadcom, Cisco, Dell, Nutanix and Red Hat.
 
+## How the day ran
+
+The day opened with lightning introductions from each project. Most of it then went to project sprints, with maintainers and product managers on hand to review work in real time, and it closed with a Show and Tell.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-lightning-intro-1.jpg" width="100%" alt="A project lightning introduction in front of a room of contributors with laptops"><br><em>Lightning introductions open the day.</em></td>
+    <td align="center"><img src="images/runai-workshop-lightning-intro-2.jpg" width="100%" alt="A presenter giving a project lightning introduction to a full room"><br><em>Each project introduced itself in a few minutes.</em></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-sprint-1.jpg" width="100%" alt="Contributors working at a laptop table with remote participants on the screen behind them"><br><em>A sprint table, with online participants on screen.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-2.jpg" width="100%" alt="Two contributors working on laptops at a sprint table"><br><em>Contribution time at a project table.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-sprint-3.jpg" width="100%" alt="Contributors in conversation at a sprint table"><br><em>A conversation at one of the tables.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-4.jpg" width="100%" alt="Contributors and a maintainer talking at a sprint table"><br><em>Working through a contribution together.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-sprint-5.jpg" width="100%" alt="A project introduction at the front of a room of contributors"><br><em>A project introduction before its sprint.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-6.jpg" width="100%" alt="A project introduction at the front of a room of contributors"><br><em>Another project kicks off its sprint.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-sprint-7.jpg" width="100%" alt="Contributors and maintainers talking in a hallway"><br><em>Hallway conversations between sprints.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-8.jpg" width="100%" alt="Laptops open on a table during a contribution sprint"><br><em>Laptops open during a sprint.</em></td>
+  </tr>
+</table>
+
 ## What we heard
 
 A first-time contributor to KAI Scheduler told us, "everyone was very friendly, approachable and helped clarify issues." Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. Open source is as much about people as it is about technology, and building together with the community is how these projects get better. It was great to see partners helping shape the Run:ai roadmap.
@@ -23,6 +58,14 @@ A first-time contributor to KAI Scheduler told us, "everyone was very friendly, 
 ## What contributors worked on
 
 Each project ran its own sprint and shared what happened in a Show and Tell at the end of the day.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-1.jpg" width="100%" alt="The Show and Tell presentation in front of the room"><br><em>The Show and Tell.</em></td>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-2.jpg" width="100%" alt="A presenter at the podium during the Show and Tell"><br><em>Projects shared what happened at their tables.</em></td>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-3.jpg" width="100%" alt="Two presenters beside a live dashboard of contribution activity during the Show and Tell"><br><em>A live dashboard tracked contributions.</em></td>
+  </tr>
+</table>
 
 - **[NVIDIA Run:ai](https://github.com/dsx-ai-factory/run-ai):** About 45 contributors opened 9 pull requests and shaped the roadmap with feedback from partners and ISVs who build on Run:ai. The maintainers had conversations with partners who embed Run:ai in their own solutions and saw real use cases. Broadcom (VMware) contributed private-registry image pulls, Cisco is running training and inference on one cluster with time-sliced compute fractions, and Mirantis would like to develop a generic k0rdent recipe that installs Run:ai as a bundle.
 - **[KAI Scheduler](https://github.com/kai-scheduler/KAI-Scheduler), [KAI Resource Management](https://github.com/kai-scheduler/kai-resource-management) and [GPU Fractioning Operator](https://github.com/kai-scheduler/gpu-fractioning):** 23 pull requests were opened, and one has already merged. About 20 issues were claimed, each with a written plan. Roadmap input prioritized the multi-cluster use case, which pushes the Reservation API forward. Network connectivity and failure detection is a hot topic, and there was a lot of interest in GPU sharing and in how the KAI Scheduler interacts with Snapshot.
@@ -34,6 +77,11 @@ Each project ran its own sprint and shared what happened in a Show and Tell at t
 ## Thank you
 
 Thank you to all of our engineering and product partners, who showed up with their expertise, energy and commitment and made the day a success. Thank you also to the NVIDIA maintainers, product managers and event team who made it run smoothly.
+
+<p align="center">
+  <img src="images/runai-workshop-core-team.jpg" width="50%" alt="Five members of the core team that helped organize the workshop, smiling around a conference table"><br>
+  <em>The core team that helped organize the workshop.</em>
+</p>
 
 ## Join the next one
 
