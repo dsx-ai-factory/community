@@ -13,14 +13,15 @@ One day, one room and a lot of laptops moved the Run:ai open-source projects fur
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h1>251</h1><strong>contributions</strong><br>8x the baseline of 30</td>
-    <td align="center" width="25%"><h1>79</h1><strong>pull requests</strong><br>about 11x the baseline of 7</td>
-    <td align="center" width="25%"><h1>29</h1><strong>first-time contributors</strong><br>about 21x the baseline of 1.4</td>
-    <td align="center" width="25%"><h1>152</h1><strong>comments</strong><br>more than 8x the baseline of 18</td>
+    <td align="center" width="20%"><h1>251</h1><strong>contributions</strong><br>8x<br>baseline 30</td>
+    <td align="center" width="20%"><h1>79</h1><strong>pull requests</strong><br>about 11x<br>baseline 7</td>
+    <td align="center" width="20%"><h1>29</h1><strong>first-timers</strong><br>about 21x<br>baseline 1.4</td>
+    <td align="center" width="20%"><h1>152</h1><strong>comments</strong><br>more than 8x<br>baseline 18</td>
+    <td align="center" width="20%"><h1>20</h1><strong>issues</strong><br>4x<br>baseline 5</td>
   </tr>
 </table>
 
-Contributors also opened 20 issues, 4x the 30-day baseline of 5. All comparisons are against the 30-day baseline.
+Every comparison is against the 30-day baseline.
 
 Contributors joined from 30 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
