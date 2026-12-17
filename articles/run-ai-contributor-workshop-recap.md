@@ -42,8 +42,8 @@ The day opened with lightning introductions from each project. Most of it then w
     <td align="center"><img src="images/runai-workshop-sprint-4.jpg" width="100%" alt="Contributors and a maintainer talking at a sprint table"><br><em>Working through a contribution together.</em></td>
   </tr>
   <tr>
-    <td align="center"><img src="images/runai-workshop-sprint-5.jpg" width="100%" alt="A project introduction at the front of a room of contributors"><br><em>A project introduction before its sprint.</em></td>
-    <td align="center"><img src="images/runai-workshop-sprint-6.jpg" width="100%" alt="A project introduction at the front of a room of contributors"><br><em>Another project kicks off its sprint.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-5.jpg" width="100%" alt="The KAI Scheduler introduction at the front of a room of contributors with laptops"><br><em>KAI Scheduler introduces its project before the sprint.</em></td>
+    <td align="center"><img src="images/runai-workshop-sprint-6.jpg" width="100%" alt="The KAI Scheduler introduction seen from the other side of the room"><br><em>The same introduction from the other side of the room.</em></td>
   </tr>
   <tr>
     <td align="center"><img src="images/runai-workshop-sprint-7.jpg" width="100%" alt="Contributors and maintainers talking in a hallway"><br><em>Hallway conversations between sprints.</em></td>
@@ -61,9 +61,9 @@ Each project ran its own sprint and shared what happened in a Show and Tell at t
 
 <table>
   <tr>
-    <td align="center"><img src="images/runai-workshop-show-and-tell-1.jpg" width="100%" alt="The Show and Tell presentation in front of the room"><br><em>The Show and Tell.</em></td>
-    <td align="center"><img src="images/runai-workshop-show-and-tell-2.jpg" width="100%" alt="A presenter at the podium during the Show and Tell"><br><em>Projects shared what happened at their tables.</em></td>
-    <td align="center"><img src="images/runai-workshop-show-and-tell-3.jpg" width="100%" alt="Two presenters beside a live dashboard of contribution activity during the Show and Tell"><br><em>A live dashboard tracked contributions.</em></td>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-1.jpg" width="100%" alt="The Show and Tell presentation in front of the room"><br><em>The Show and Tell brings the whole room together.</em></td>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-2.jpg" width="100%" alt="A presenter at the podium during the Show and Tell"><br><em>Each project shared what happened at its table.</em></td>
+    <td align="center"><img src="images/runai-workshop-show-and-tell-3.jpg" width="100%" alt="Two presenters beside a live dashboard of contribution activity during the Show and Tell"><br><em>Presenting the Show and Tell beside a live contribution dashboard.</em></td>
   </tr>
 </table>
 
