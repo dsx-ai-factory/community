@@ -87,7 +87,7 @@ Thank you to all of our engineering and product partners, who showed up with the
 
 ## Join the next one
 
-If you would like to build and grow an open-source community around a DSX project, or bring your company to a future workshop, join the [dsx-ai-factory](https://inviter.co/dsx-ai-factory) Slack org, then reach out to the core team in our [Slack channel](https://dsx-ai-factory.slack.com/archives/C0CN3DSP7E2). You can also explore the [DSX AI Factory projects](https://github.com/dsx-ai-factory) and look for newcomer issues any time.
+If you would like to build and grow an open-source community around a DSX project, or bring your company to a future workshop, join the [dsx-ai-factory](https://inviter.co/dsx-ai-factory) Slack org, then connect with us in [#nvidia-runai-contributor-workshop-dec16](https://dsx-ai-factory.slack.com/archives/C0CL68G71S9). You can also explore the [DSX AI Factory projects](https://github.com/dsx-ai-factory) and look for newcomer issues any time.
 
 Happy holidays!
 
