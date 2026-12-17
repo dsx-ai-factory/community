@@ -11,19 +11,11 @@ Building on the momentum from our [first contributor workshop in September](dsx-
 
 One day, one room and a lot of laptops moved the Run:ai open-source projects further than a typical month does.
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="20%"><h1>251</h1><strong>contributions</strong><br>8x (30)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td align="center" valign="top" width="20%"><h1>79</h1><strong>pull requests</strong><br>11x (7)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td align="center" valign="top" width="20%"><h1>20</h1><strong>issues</strong><br>4x (5)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td align="center" valign="top" width="20%"><h1>152</h1><strong>comments</strong><br>8.4x (18)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td align="center" valign="top" width="20%"><h1>29</h1><strong>first-timers</strong><br>21x (1.4)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-  </tr>
-</table>
+<img src="images/runai-workshop-numbers.svg" width="100%" alt="Workshop day compared with the 30-day baseline: 251 contributions (8x), 79 pull requests (11x), 20 issues (4x), 152 comments (8.4x) and 29 first-time contributors (21x)">
 
-<sub>Legend: the multiplier compares the workshop day with the 30-day baseline, which is shown in parentheses. Multipliers are rounded.</sub>
+<sub>Multipliers compare the workshop day with the 30-day baseline and are rounded.</sub>
 
-Contributors joined from 30 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
+Contributors joined from 28 companies, universities and other organizations, along with several independent contributors. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, HPE, Kubex, Lambda, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
 ## How the day ran
 
@@ -81,7 +73,7 @@ Each project ran its own sprint and shared what happened in a Show and Tell at t
 
 - **[NVIDIA Run:ai](https://github.com/dsx-ai-factory/run-ai):** About 45 contributors opened 9 pull requests and shaped the roadmap with feedback from partners and ISVs who build on Run:ai. The maintainers had conversations with partners who embed Run:ai in their own solutions and saw real use cases. One partner contributed private-registry image pulls, another is running training and inference on one cluster with time-sliced compute fractions, and a third would like to develop a generic k0rdent recipe that installs Run:ai as a bundle.
 - **[KAI Scheduler](https://github.com/kai-scheduler/KAI-Scheduler), [KAI Resource Management](https://github.com/kai-scheduler/kai-resource-management) and [GPU Fractioning Operator](https://github.com/kai-scheduler/gpu-fractioning):** 23 pull requests were opened, and one has already merged. About 20 issues were claimed, each with a written plan. Roadmap input prioritized the multi-cluster use case, which pushes the Reservation API forward. Network connectivity and failure detection is a hot topic, and there was a lot of interest in GPU sharing and in how the KAI Scheduler interacts with Snapshot.
-- **[Workload Map](https://github.com/dsx-ai-factory/workload-map):** Contributors opened 3 pull requests and started collaboration discussions with Nirmata (Kyverno) and the Open Compute Project.
+- **[Workload Map](https://github.com/dsx-ai-factory/workload-map):** Contributors opened 3 pull requests and started collaboration discussions with two outside open-source communities.
 - **[Model Streamer](https://github.com/dsx-ai-factory/model-streamer):** Eight new contributors opened 24 pull requests that improve setup, documentation and object-storage downloads.
 - **[Snapshot](https://github.com/ai-dynamo/snapshot):** 16 contributions came in: 6 pull requests, 6 issues and 4 issue comments. An S3 permission fix and improved error handling and observability have already shipped.
 - **[Grove](https://github.com/ai-dynamo/grove):** Four contributors shaped the design of the next workload API for AI, with follow-up on Kubernetes platform integrations.
