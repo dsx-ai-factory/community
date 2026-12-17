@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="100%" role="img" aria-labelledby="t d">
+<title id="t">Workshop day compared with the 30-day baseline</title>
+<desc id="d">251 contributions, 8x the baseline of 30; 79 pull requests, 11x the baseline of 7; 20 issues, 4x the baseline of 5; 152 comments, 8.4x the baseline of 18; 29 first-timers, 21x the baseline of 1.4</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle;fill:#1f2328}.n{font-size:64px;font-weight:700}.l{font-size:22px;font-weight:600}.m{font-size:20px;fill:#59636e}.b{stroke:#d1d9e0}@media (prefers-color-scheme:dark){text{fill:#f0f6fc}.m{fill:#9198a1}.b{stroke:#3d444d}}</style>
+<rect x="1" y="1" width="998" height="218" rx="10" fill="none" class="b" stroke-width="2"/>
+<text x="100.0" y="95" class="n">251</text>
+<text x="100.0" y="135" class="l">contributions</text>
+<text x="100.0" y="170" class="m">8x (up from 30)</text>
+<line x1="200.0" y1="30" x2="200.0" y2="190" class="b" stroke-width="2"/>
+<text x="300.0" y="95" class="n">79</text>
+<text x="300.0" y="135" class="l">pull requests</text>
+<text x="300.0" y="170" class="m">11x (up from 7)</text>
+<line x1="400.0" y1="30" x2="400.0" y2="190" class="b" stroke-width="2"/>
+<text x="500.0" y="95" class="n">20</text>
+<text x="500.0" y="135" class="l">issues</text>
+<text x="500.0" y="170" class="m">4x (up from 5)</text>
+<line x1="600.0" y1="30" x2="600.0" y2="190" class="b" stroke-width="2"/>
+<text x="700.0" y="95" class="n">152</text>
+<text x="700.0" y="135" class="l">comments</text>
+<text x="700.0" y="170" class="m">8.4x (up from 18)</text>
+<line x1="800.0" y1="30" x2="800.0" y2="190" class="b" stroke-width="2"/>
+<text x="900.0" y="95" class="n">29</text>
+<text x="900.0" y="135" class="l">first-timers</text>
+<text x="900.0" y="170" class="m">21x (up from 1.4)</text>
+</svg>
