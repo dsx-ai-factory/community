@@ -15,7 +15,7 @@ One day, one room and a lot of laptops moved the Run:ai open-source projects fur
 
 <sub>Multipliers compare the workshop day with the 30-day baseline and are rounded.</sub>
 
-Contributors joined from 28 companies, universities and other organizations, along with several independent contributors. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, HPE, Kubex, Lambda, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
+Contributors joined from 32 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
 ## How the day ran
 
