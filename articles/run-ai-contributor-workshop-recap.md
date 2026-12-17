@@ -13,7 +13,7 @@ The workshop helped grow awareness of, and build momentum around, the Run:ai ope
 
 | | Workshop day | 30-day baseline | Change |
 | --- | --- | --- | --- |
-| Pull requests | 79 | 7 | up 10x |
+| Pull requests | 79 | 7 | up about 11x |
 | Issues | 20 | 5 | up 4x |
 | Comments on pull requests and issues | 152 | 18 | up 8.5x |
 | All activity | 251 | 30 | up 8x |
