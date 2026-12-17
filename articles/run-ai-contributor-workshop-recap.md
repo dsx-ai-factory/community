@@ -55,7 +55,13 @@ The day opened with lightning introductions from each project. Most of it then w
 
 ## What we heard
 
-A first-time contributor to KAI Scheduler told us, "everyone was very friendly, approachable and helped clarify issues." Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. Open source is as much about people as it is about technology, and building together with the community is how these projects get better. It was great to see partners helping shape the Run:ai roadmap.
+A first-time contributor to KAI Scheduler told us, "everyone was very friendly, approachable and helped clarify issues." That one comment says as much about the workshop as any number in this article.
+
+Open source runs on people. Code gets written, reviewed and maintained by people who trust each other enough to ask a question, push back on a design or take on an issue someone else described. Of the contributors who joined us, 29 were first-timers, and what they needed first was not a feature or a tool. It was someone to ask. A maintainer a few feet away turns a confusing codebase into a conversation, and a first pull request into the start of a working relationship.
+
+It worked in the other direction too. Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. The roadmap input came the same way, from conversations rather than tickets: partners and ISVs who build on Run:ai told the maintainers what they need, and the multi-cluster use case moved up as a result.
+
+That is why we measure success by who is still contributing 90 days later, not only by what was opened on the day. Technology gets a project started, and people keep it going. It was great to see partners helping shape the Run:ai roadmap, and we want to keep building it together.
 
 ## What contributors worked on
 
