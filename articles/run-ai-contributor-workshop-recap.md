@@ -57,6 +57,8 @@ Open source runs on people. Code gets written, reviewed and maintained by people
 
 It worked in the other direction too. Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. Contributors also told us how to make contributing easier. One suggested breaking issues down into several sub-issues, because that lets them open focused pull requests that are easy to test. The roadmap input came the same way, from conversations rather than tickets: partners and ISVs who build on Run:ai told the maintainers what they need, and the multi-cluster use case moved up as a result.
 
+Contributors also arrived with problems of their own. Upbound’s Modelplane maintainers came with two and left with changes to three projects: faster parallel S3 downloads in Model Streamer, a restore-key proposal for Snapshot, and a fix that lets two pods share one GPU in KAI Scheduler. Dennis wrote about the day in [A Day at NVIDIA’s Run:ai Open Source Workshop](https://modelplane.ai/blog/run-ai-workshop).
+
 That is why we measure success by who is still contributing 90 days later, not only by what was opened on the day. Technology gets a project started, and people keep it going. It was great to see partners helping shape the Run:ai roadmap, and we want to keep building it together.
 
 ## What contributors worked on
@@ -80,12 +82,18 @@ Each project ran its own sprint and shared what happened in a Show and Tell at t
 
 ## Thank you
 
-Thank you to all of our engineering and product partners, who showed up with their expertise, energy and commitment and made the day a success. Thank you also to the NVIDIA maintainers, product managers and event team who made it run smoothly.
+Thank you to every contributor who shared feedback on features, brought their use cases, opened a pull request, filed an issue or asked a question to share these projects. Thank you to all of NVIDIA maintainers and product managers, who showed up with their expertise, energy and commitment and made the day a success.
+
+It was a great partnership with the core team, who handled engineering and product readiness, logistics and the attendee experience and made the day run smoothly.
 
 <p align="center">
   <img src="images/runai-workshop-core-team.jpg" width="50%" alt="Five members of the core team that helped organize the workshop, smiling around a conference table"><br>
-  <em>The core team that helped organize the workshop.</em>
+  <em>The core team that brought the community together at NVIDIA headquarters.</em>
 </p>
+
+### What happens next
+
+What happens to the pull requests opened at the workshop? Maintainers will review them. We’ll share progress updates in the next 90 days, covering what merged, what is in review and what follow-up work has started.
 
 ## Get involved
 
@@ -95,7 +103,9 @@ You don't have to wait for the next workshop. Here are three ways to start:
 - **Explore the projects.** Browse the open-source projects in the [dsx-ai-factory GitHub organization](https://github.com/dsx-ai-factory) and look for newcomer issues.
 - **Join a community meeting.** Find a meeting for the project you care about on the [community meetings page](https://github.com/dsx-ai-factory/community/blob/main/communities/README.md).
 
-Happy holidays!
+Thank you for building with us. See you at the next one!
+
+Arun Gupta and Shally Garg, your workshop hosts
 
 ---
 
