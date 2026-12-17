@@ -1,6 +1,6 @@
 # Deck the Halls with Pull Requests: Recap of the Run:ai Contributor Workshop
 
-Building on the momentum from our [first contributor workshop in September](dsx-os-contributor-workshop-30-days-later.md) and our [KubeCon North America workshop in Salt Lake City](kubecon-2026-dsx-os-contributor-workshop.md), we wrapped up the third DSX OSS Contributor Workshop on December 16 at NVIDIA headquarters in Santa Clara, with partners joining both in person and online. This workshop centered on [NVIDIA Run:ai](https://github.com/dsx-ai-factory/run-ai) and its ecosystem of related open-source projects. The [registration and agenda](run-ai-contributor-workshop.md) describe how the day was planned.
+Building on the momentum from our [first contributor workshop in September](https://github.com/dsx-ai-factory/community/blob/main/articles/dsx-os-contributor-workshop-30-days-later.md) and our [KubeCon North America workshop in Salt Lake City](https://github.com/dsx-ai-factory/community/blob/main/articles/kubecon-2026-dsx-os-contributor-workshop.md), we wrapped up the third DSX OSS Contributor Workshop on December 16 at NVIDIA headquarters in Santa Clara, with partners joining both in person and online. This workshop centered on [NVIDIA Run:ai](https://github.com/dsx-ai-factory/run-ai) and its ecosystem of related open-source projects. The [registration and agenda](https://github.com/dsx-ai-factory/community/blob/main/articles/run-ai-contributor-workshop.md) describe how the day was planned.
 
 ## The day in numbers
 
