@@ -59,7 +59,7 @@ A first-time contributor to KAI Scheduler told us, "everyone was very friendly, 
 
 Open source runs on people. Code gets written, reviewed and maintained by people who trust each other enough to ask a question, push back on a design or take on an issue someone else described. Of the contributors who joined us, 29 were first-timers, and what they needed first was not a feature or a tool. It was someone to ask. A maintainer a few feet away turns a confusing codebase into a conversation, and a first pull request into the start of a working relationship.
 
-It worked in the other direction too. Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. The roadmap input came the same way, from conversations rather than tickets: partners and ISVs who build on Run:ai told the maintainers what they need, and the multi-cluster use case moved up as a result.
+It worked in the other direction too. Several people who have been contributing to these projects for a while were excited to meet the maintainers in person. Contributors also told us how to make contributing easier. One suggested breaking issues down into several sub-issues, because that lets them open focused pull requests that are easy to test. The roadmap input came the same way, from conversations rather than tickets: partners and ISVs who build on Run:ai told the maintainers what they need, and the multi-cluster use case moved up as a result.
 
 That is why we measure success by who is still contributing 90 days later, not only by what was opened on the day. Technology gets a project started, and people keep it going. It was great to see partners helping shape the Run:ai roadmap, and we want to keep building it together.
 
