@@ -11,7 +11,7 @@ Building on the momentum from our [first contributor workshop in September](dsx-
 
 One day, one room and a lot of laptops moved the Run:ai open-source projects further than a typical month does.
 
-<table align="center">
+<table width="100%">
   <tr>
     <td align="center" width="20%"><h1>251</h1><strong>contributions</strong><br>8x<br>baseline 30</td>
     <td align="center" width="20%"><h1>79</h1><strong>pull requests</strong><br>about 11x<br>baseline 7</td>
