@@ -19,7 +19,7 @@ The workshop helped grow awareness of, and build momentum around, the Run:ai ope
 | All activity | 251 | 30 | up 8x |
 | First-time contributors | 29 | 1.4 | up about 21x |
 
-Contributors joined from 30 companies, including Nirmata, PayPal, Fireworks AI, HPE, Spectro Cloud, SUSE, Lambda, Mirantis, Salesforce, Upbound, Broadcom, Cisco, Dell, Nutanix and Red Hat.
+Contributors joined from 30 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
 ## How the day ran
 
