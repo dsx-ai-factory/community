@@ -13,22 +13,14 @@ One day, one room and a lot of laptops moved the Run:ai open-source projects fur
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h1>251</h1><strong>contributions in one day</strong><br>8x the 30-day baseline</td>
-    <td align="center" width="25%"><h1>79</h1><strong>pull requests opened</strong><br>about 11x the baseline</td>
-    <td align="center" width="25%"><h1>29</h1><strong>first-time contributors</strong><br>about 21x the baseline</td>
-    <td align="center" width="25%"><h1>152</h1><strong>review and issue comments</strong><br>more than 8x the baseline</td>
+    <td align="center" width="25%"><h1>251</h1><strong>contributions</strong><br>8x the baseline of 30</td>
+    <td align="center" width="25%"><h1>79</h1><strong>pull requests</strong><br>about 11x the baseline of 7</td>
+    <td align="center" width="25%"><h1>29</h1><strong>first-time contributors</strong><br>about 21x the baseline of 1.4</td>
+    <td align="center" width="25%"><h1>152</h1><strong>comments</strong><br>more than 8x the baseline of 18</td>
   </tr>
 </table>
 
-The full picture, compared with the 30-day baseline:
-
-| | Workshop day | 30-day baseline | Change |
-| --- | --- | --- | --- |
-| First-time contributors | 29 | 1.4 | **up about 21x** |
-| Pull requests | 79 | 7 | **up about 11x** |
-| Comments on pull requests and issues | 152 | 18 | **up more than 8x** |
-| All activity | 251 | 30 | **up 8x** |
-| Issues | 20 | 5 | **up 4x** |
+Contributors also opened 20 issues, 4x the 30-day baseline of 5. All comparisons are against the 30-day baseline.
 
 Contributors joined from 30 companies, universities and other organizations. The affiliations they listed, in alphabetical order, were Akhetonics, American Express, Amphenol, apache.org, Broadcom, Cisco, CU Boulder, Dell, Fanatics, Fireworks AI, gitmachine, HPE, Independent Researcher, Kubex, Lambda, linux.com, Mirantis, NEU, Nirmata, Nokia, Nutanix, OpenLM, PayPal, Prometrix, Red Hat, Salesforce, Serra Consultancy Services, Spectro Cloud, SUSE, University at Buffalo AI Innovation Lab, University of Auckland and Upbound.
 
