@@ -32,6 +32,12 @@ The day opened with lightning introductions from each project. Most of it then w
   </tr>
 </table>
 
+<p align="center">
+  <img src="images/runai-workshop-sprint-5.jpg" width="49%" alt="The KAI Scheduler introduction at the front of a room of contributors with laptops">
+  <img src="images/runai-workshop-sprint-6.jpg" width="49%" alt="The KAI Scheduler introduction seen from the other side of the room"><br>
+  <em>KAI Scheduler introduces its project before the sprint, seen from both sides of the room.</em>
+</p>
+
 <table>
   <tr>
     <td align="center"><img src="images/runai-workshop-sprint-1.jpg" width="100%" alt="Contributors working at a laptop table with remote participants on the screen behind them"><br><em>A sprint table, with online participants on screen.</em></td>
@@ -40,10 +46,6 @@ The day opened with lightning introductions from each project. Most of it then w
   <tr>
     <td align="center"><img src="images/runai-workshop-sprint-3.jpg" width="100%" alt="Contributors in conversation at a sprint table"><br><em>A conversation at one of the tables.</em></td>
     <td align="center"><img src="images/runai-workshop-sprint-4.jpg" width="100%" alt="Contributors and a maintainer talking at a sprint table"><br><em>Working through a contribution together.</em></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/runai-workshop-sprint-5.jpg" width="100%" alt="The KAI Scheduler introduction at the front of a room of contributors with laptops"><br><em>KAI Scheduler introduces its project before the sprint.</em></td>
-    <td align="center"><img src="images/runai-workshop-sprint-6.jpg" width="100%" alt="The KAI Scheduler introduction seen from the other side of the room"><br><em>The same introduction from the other side of the room.</em></td>
   </tr>
   <tr>
     <td align="center"><img src="images/runai-workshop-sprint-7.jpg" width="100%" alt="Contributors and maintainers talking in a hallway"><br><em>Hallway conversations between sprints.</em></td>
